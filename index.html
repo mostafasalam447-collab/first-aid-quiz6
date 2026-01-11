@@ -1,0 +1,477 @@
+const questions = [
+  {
+    q: "1) Your check of the scene suggests that a victim has suffered an electrical shock. The first thing to do is.",
+    options: ["Cover all burns with a dry loose dressing.","Ask a bystander to help you move the victim.","Place the victim on one side with the head down.","Make sure the power is turned off"],
+    answer: 3
+  },
+  {
+    q: "2) A victim of a car accident has just vomited and now appears to be coughing up blood. He is breathing very quickly and his pulse is weak and fast. What is most likely wrong?",
+    options: ["He is having a seizure.","He has internal bleeding.","He is having a heart attack.","He is having a diabetic emergency."],
+    answer: 1
+  },
+  {
+    q: "3) You are caring for a victim with a burned hand. Put the hand in cool water if ....",
+    options: ["The burns are very deep","There are burns with open blisters.","The burns are minor with no open blisters.","You should put the hand in cool water for all of the above."],
+    answer: 2
+  },
+  {
+    q: "4) A victim has lost a lot of blood through a deep cut in his leg. He is breathing fast and seems pail and restless. He is probably ....",
+    options: ["Having a stroke.","Having a heart attack.","In shock.","Choking."],
+    answer: 2
+  },
+  {
+    q: "5) For which of the following burn victims should you immediately call your local emergency phone number?",
+    options: ["A 40-year-old man who has burned his hand with hot coffee.","A 68-year-old woman who has a blistered grease burn on her hands and arms.","A 26-year-old woman who has a sunburn on her shoulders.","All of the above."],
+    answer: 1
+  },
+  {
+    q: "6) A 15-year-old boy has just splashed a chemical on his face. After sending someone to call for an ambulance, you would ....",
+    options: ["Cover the burned area.","Have the victim stay calm until ambulance arrives.","Flush the burned area with large amounts of water until the ambulance arrives.","Immediately drive the victim to the hospital."],
+    answer: 2
+  },
+  {
+    q: "7) Why should you cover burns with a clean or sterile dressing?",
+    options: ["To prevent infection.","To cool burned area.","To keep the burned area warm.","Both a and c"],
+    answer: 3
+  },
+  {
+    q: "8) You find a person at the bottom of the stairs. He appears to have fallen and seems badly hurt. After sending someone for help, you would ....",
+    options: ["Roll the victim onto his stomach keeping the head and back in a straight line.","Roll the victim onto one side.","Position victim onto one side.","Attempt to keep the victim from moving."],
+    answer: 3
+  },
+  {
+    q: "9) A victim has a large piece of glass sticking out of her leg. You should ....",
+    options: ["Leave the glass in her leg and control the bleeding.","Call your local emergency phone number.","Remove the glass and then control the bleeding.","Both a and b"],
+    answer: 3
+  },
+  {
+    q: "10) What should be your first concern at the scene where a person has been seriously burned?",
+    options: ["Checking the scene for safety.","Checking the victims breathing and pulse.","Calling your local emergency phone number.","Cooling the burned area."],
+    answer: 0
+  },
+  {
+    q: "11) A woman has fallen and burned her ankle. She says she heard something snap. She looks pale and is sweating. What should you do?",
+    options: ["Have the victim walk on the injured ankle.","Care for the injury as if it were serious.","Apply heat and elevate the injury.","Apply a dressing and loosely bandage."],
+    answer: 1
+  },
+  {
+    q: "12) Which of the following should be done for a person experiencing a heat related illness.",
+    options: ["Keep the victim warm.","Force the victim to drink fluids.","Apply cool wet cloths.","Place the victim in warm water."],
+    answer: 2
+  },
+  {
+    q: "13) Which should be part of your care for a severely bleeding open wound?",
+    options: ["Allow the wound to bleed in order to minimize infection.","Apply direct pressure and elevate the injured area. (If no broken bones)","Use a tourniquet to stop all blood flow.","Both b and c"],
+    answer: 1
+  },
+  {
+    q: "14) What should you do if you think a victim has serious internal bleeding?",
+    options: ["Apply heat to the injured area.","Call your local emergency phone number for help.","Place the victim in a sitting position.","Give fluids to replace blood loss."],
+    answer: 1
+  },
+  {
+    q: "15) Which is the first step when caring for bleeding wounds.",
+    options: ["Apply direct pressure with a clean or sterile dressing.","Apply pressure at the pressure point.","Add bulky dressings to reinforce blood-soaked bandages.","Elevate the wound."],
+    answer: 0
+  },
+  {
+    q: "16) How can you reduce the risk of disease transmission when caring for open, bleeding wounds?",
+    options: ["Wash your hands immediately after giving care.","Avoid direct contact with blood.","Use protective barriers such as gloves or plastic wrap.","All of the above."],
+    answer: 3
+  },
+  {
+    q: "17) Dressing and bandages are used to.",
+    options: ["Reduce the victim's pain.","Reduce internal bleeding.","Help control bleeding and prevent infection.","Make it easier to take the victim to the hospital"],
+    answer: 2
+  },
+  {
+    q: "18) When giving care for external bleeding, what should you do first?",
+    options: ["Elevate the injury.","Apply direct pressure.","Apply a loose dressing.","Apply a tourniquet."],
+    answer: 1
+  },
+  {
+    q: "19) Bandages are used for ....",
+    options: ["Applying directly to a wound to soak up blood.","To hold dressings in place, apply pressure and control bleeding.","Ease pain.","Small cuts only"],
+    answer: 1
+  },
+  {
+    q: "20) Dressings and pads ....",
+    options: ["Should be removed when blood soaked. New ones should be applied.","Are used to help control bleeding and keep germs out.","Are not included in a first aid kit.","Should be applied to a sucking chest wound"],
+    answer: 1
+  },
+  {
+    q: "21) Which symptoms would indicate internal bleeding?",
+    options: ["Rapid weak pulse, Excessive thirst.","Skin that feels cool or moist, or looks pale or bluish.","Tender, swollen, bruised, or hard areas of his body, such as the abdomen.","All of the above."],
+    answer: 3
+  },
+  {
+    q: "22) Which is not a symptom of shock ....",
+    options: ["Strong thirst, nausea, or vomiting.","abdominal colic.","Restless or irritability.","Rapid breathing or rapid pulse."],
+    answer: 1
+  },
+  {
+    q: "23) A first-degree burn ....",
+    options: ["Involves only the top layer of skin.","Is red and blistered.","Destroys all layers of skin.","Is the most serious of burns."],
+    answer: 0
+  },
+  {
+    q: "24) When caring for someone who has suffered an electrical burn, you would not ....",
+    options: ["Check breathing and pulse.","Check for possible fractures.","Cool the burned area.","Treat for shock."],
+    answer: 2
+  },
+  {
+    q: "25) When caring for a student who is suffering from heat cramps.",
+    options: ["Apply cold packs","Give cool water or sports drink.","Have student keep walking slowly to work the cramp out.","Massage the muscle vigorously to increase circulation."],
+    answer: 1
+  },
+  {
+    q: "26) What symptoms are associated with heat exhaustion ....",
+    options: ["Cool, moist, pale, or flushed skin.","Rapid weak pulse.","Rapid, shallow breathing.","All of the above."],
+    answer: 3
+  },
+  {
+    q: "27) Heat stroke ....",
+    options: ["Causes very high body temperature.","Hot red or dry skin.","Rapid weak pulse, shallow breathing.","All of the above."],
+    answer: 3
+  },
+  {
+    q: "28) What would you do for a victim who has internal bleeding?",
+    options: ["Keep the victim quiet and lying down.","Bend knees to make them comfortable.","Both a and b","None of the above."],
+    answer: 2
+  },
+  {
+    q: "29) Internal bleeding can be caused by:",
+    options: ["Injury","Illness","Medication","All of the above."],
+    answer: 3
+  },
+  {
+    q: "30) What do you do for a
+{
+    q: "31) What is more serious?",
+    options: ["Heat Stroke","Heat Exhaustion","Heat Cramps","Heat Rash"],
+    answer: 0
+  },
+  {
+    q: "32) Shock is a condition where:",
+    options: ["The respiratory system fails to deliver air to the lungs.","The cardiovascular system fails to deliver blood to the heart.","The circulatory system fails to deliver blood to all parts of the body.","All of the above."],
+    answer: 2
+  },
+  {
+    q: "33) In general, a splint should be ....",
+    options: ["Loose, so that the victim can still move the injured limb.","not so tight that it slows circulation.","Tied with cravats over the injured area.","None of the above."],
+    answer: 1
+  },
+  {
+    q: "34) Splint an injury to a muscle, bone, or joint only when ....",
+    options: ["You have to move or transport the victim.","You can do so without hurting the victim.","You have splinting materials available.","Both a and b"],
+    answer: 3
+  },
+  {
+    q: "35) A wound where there is damage to the soft tissue and blood vessels under the skin is called .....",
+    options: ["A scrape","A cut","A bruise","An avulsion"],
+    answer: 2
+  },
+  {
+    q: "36) When caring for a victim with a bloody nose you would not ..",
+    options: ["Apply an ice pack to the bridge of the nose.","Apply pressure to upper lip just beneath nose.","Have the victim sit with head tilted slightly backward while pinching the nostrils together.","Have the victim sit with head tilted slightly forward while pinching the nostrils together."],
+    answer: 2
+  },
+  {
+    q: "37) Wounds that would require stitches are.",
+    options: ["Over an inch long.","Operation wound.","Bleeding from an artery or uncontrolled bleeding.","All of the above."],
+    answer: 3
+  },
+  {
+    q: "38) Hypothermia ....",
+    options: ["Is not life threatening.","Victims must be heated up as fast as possible.","Is caused by exposure to temperatures below freezing","Can be caused by swimming in waters below 70 degrees"],
+    answer: 3
+  },
+  {
+    q: "39) Soft tissue wounds should be cared for by:",
+    options: ["Heat and elastic bandages.","Ice and elevation.","Apply direct pressure on the area to cut down on bleeding under skin.","Both b and c"],
+    answer: 3
+  },
+  {
+    q: "40) A boy is shot with an arrow through the chest and out the back, what would be the best course of action?",
+    options: ["Remove the arrow and apply sterile gauze to the wound.","Do not remove the arrow, place several dressings around the arrow to keep it from moving, bandage the dressings in place around the arrow.","Do not remove the arrow; break off the part out the back, bandage with dressing around the arrow to hold it in place.","Remove the arrow, wash the area, and bandage with sterile gauze."],
+    answer: 1
+  },
+  {
+    q: "41) A boy has a sliver in his eye, you should ....",
+    options: ["attempt to remove the splinter with tweezers.","flush the eye with cool water or milk.","Leave the sliver in, Call for help.","Wrap sterile gauze around the head covering both eyes."],
+    answer: 2
+  },
+  {
+    q: "42) A boy with frostbite on his feet, what should you do?",
+    options: ["Rub his feet vigorously until feeling and color return.","Apply hot moist towels to feet and message gently.","Soak feet in warm water, bandage with dry sterile dressing.","Soak feet in warm water not more than 90 degrees; rub feet gently until feeling and color return, then wrap with sterile dressing."],
+    answer: 3
+  },
+  {
+    q: "43) What do you do for a victim who has a bleeding injury to the mouth and you are sure that there is no head, neck, or spine injury.",
+    options: ["Keep victim seated with head tilted slightly forward.","Keep victim seated with head tilted slightly backward.","Have the victim lie down on their side.","Either a or c"],
+    answer: 3
+  },
+  {
+    q: "44) What is an open fracture?",
+    options: ["A fracture in which the bone ends can move around.","A fracture in which the bone is exposed as the skin is broken.","A fracture which causes complications such as a punctured lung.","A fracture in which the bone has bent and split."],
+    answer: 1
+  },
+  {
+    q: "45) Which medical condition will develop from severe blood loss?",
+    options: ["Shock.","Hypoglycemia.","Anaphylaxis.","Hypothermia"],
+    answer: 0
+  },
+  {
+    q: "46) What names are given to the three different depths of burns?",
+    options: ["Small, medium and large.","First, second and third degree.","Minor, medium and severe.","Superficial, partial thickness, full thickness."],
+    answer: 1
+  },
+  {
+    q: "47) The purpose of placing an injured arm in a sling is to allow the arm to.",
+    options: ["heal","strengthen","rest","swell"],
+    answer: 2
+  },
+  {
+    q: "48) Which of the following is NOT a benefit of placing ice on a fracture?",
+    options: ["decreased healing","reduced pain","decreased swelling","reduced bleeding"],
+    answer: 0
+  },
+  {
+    q: "49) A person, who is unconscious, not breathing, has a no pulse, needs ....",
+    options: ["CPR","abdominal thrust maneuver.","Rescue breathing.","Back blows and chest thrusts."],
+    answer: 0
+  },
+  {
+    q: "50) A victim of a car accident has just vomited and now appears to be coughing up blood. He is breathing very quickly, and his pulse is weak and fast. What is most likely wrong?",
+    options: ["He is having a seizure.","He has internal bleeding.","He is having a heart attack.","He is having a diabetic emergency."],
+    answer: 1
+  },
+  {
+    q: "51) A victim has lost a lot of blood through a deep cut in his leg. He is breathing fast and seems pail and restless. He is probably ....",
+    options: ["Having a stroke.","Having a heart attack.","In shock.","Choking."],
+    answer: 2
+  },
+  {
+    q: "52) Which is not a symptom of heart attack.",
+    options: ["Chest pain.","Red, hot, or dry skin.","Pale or bluish in color.","Profuse sweating"],
+    answer: 1
+  },
+  {
+    q: "53) When performing adult CPR, you give ....",
+    options: ["2 slow breaths and 30 chest compressions.","1 slow breath and 10 chest compressions.","5 slow breaths and 10 chest compressions.","3 slow breaths and 15 chest compressions."],
+    answer: 0
+  },
+  {
+    q: "54) When performing CPR on a child you give ....",
+    options: ["4 slow breaths and 20 chest compressions.","1 slow breath and 5 chest compressions.","2 slow breaths and 30 chest compressions.","2 slow breaths and 15 chest compressions"],
+    answer: 3
+  },
+  {
+    q: "55) When caring for a choking infant, what position is the infant held in?",
+    options: ["Upside down by the ankles and shoulders.","Face up on a flat surface.","Face down on your forearm with head lower than the body.","Face down on your knee, with head lower than the body."],
+    answer: 2
+  },
+  {
+    q: "56) You have a person who is conscious, and refuses help, now become unconscious state, what should you do?",
+    options: ["Permission is 'Implied' if the victim is unconscious.","Start CPR","Call 123 and wait until professional help arrives.","Head tilt chain left"],
+    answer: 0
+  },
+  {
+    q: "57) A man is having a heart attack, he has medication with him, what should You do?",
+    options: ["Give the medicine to him placing it under the tongue, Call 123.","Assist him with the medicine, call 123, and reassure him until help arrives.","Call 123, place medicine in mouth and begin CPR.","Have the victim lay down, Call 123."],
+    answer: 1
+  },
+  {
+    q: "58) A girl is not breathing but has a pulse, what would be the best course of action?",
+    options: ["Call 123 and begin CPR immediately.","Call 123 and begin rescue breathing.","Call 123, check for blocked airway, begin CPR.","Call 123, and wait for professional medical help to arrive"],
+    answer: 1
+  },
+  {
+    q: "59) Where would you check the pulse on a 12-year-old boy?",
+{
+    q: "61) When performing CPR on an adult, how deep should the chest compressions be?",
+    options: ["1-2 cm","3-4 cm","2-3 cm","5-6 cm"],
+    answer: 3
+  },
+  {
+{
+  q: "60) What do you do for a victim who has stopped breathing but still has a pulse?",
+  options: [
+    "Give rescue breathing.",
+    "Start CPR immediately.",
+    "Call 123 and wait.",
+    "Give abdominal thrusts."
+  ],
+  answer: 0
+},
+    q: "62) A first aid responder should move a victim when ....",
+    options: ["We should move any victim at any time.","The victim is in a dangerous position.","Never move a victim","Both a & b"],
+    answer: 1
+  },
+  {
+    q: "63) An eight-year-old child is unconscious, and the airway is blocked. You should:",
+    options: ["Give abdominal thrusts","Begin CPR","Begin blind search in victim mouth.","All of the above"],
+    answer: 0
+  },
+  {
+    q: "64) Exhaled air contains about ------- percent oxygen.",
+    options: ["13%","16%","21%","24%"],
+    answer: 1
+  },
+  {
+    q: "65) Which symptoms would indicate internal bleeding?",
+    options: ["Rapid weak pulse, Excessive thirst.","Skin that feels cool or moist or looks pale or bluish.","Tender, swollen, bruised, or hard areas of his body, such as the abdomen.","All of the above."],
+    answer: 3
+  },
+  {
+    q: "66) A stroke consists of which following signs.",
+    options: ["Chest pain","Sweaty","Weakness","Nausea"],
+    answer: 2
+  },
+  {
+    q: "67) Which of the following can cause a stroke?",
+    options: ["A blood clot in an artery in the brain.","A blood clot in an artery in the heart.","A blood clot in an artery in the leg.","A blood clot in an artery in the lungs."],
+    answer: 0
+  },
+  {
+    q: "68) The recommended rate of compression for an adult is:",
+    options: ["80-100 per minute.","100-120 per minute.","120-140 per minute.","140-160 per minute."],
+    answer: 1
+  },
+  {
+    q: "69) What would you do for a victim who has internal bleeding?",
+    options: ["Keep the victim quiet and lying down.","Bend knees to make them comfortable.","Both a and b","None of the above."],
+    answer: 2
+  },
+  {
+    q: "70) You are a lone first aider and have an unconscious non-breathing adult, what should you do first?",
+    options: ["Start CPR with 30 chest compressions.","Give five initial rescue breaths.","Call 123 requesting AED (defibrillator) and ambulance.","Give two initial rescue breaths"],
+    answer: 2
+  },
+  {
+    q: "71) The first leading cause of death worldwide is:",
+    options: ["Heat Stroke.","Heat Exhaustion.","Acute ischemic stroke.","Acute coronary syndrome (heart attack)."],
+    answer: 3
+  },
+  {
+    q: "72) Symptoms of a Stroke can be:",
+    options: ["Poisoning, burns, and/or blood loss.","Droopy face, arm, and/or speech.","Lack of oxygen, wheezing, and/or sweating.","Shoulder pain."],
+    answer: 1
+  },
+  {
+    q: "73) You should ask the patient if He/ She is okay before performing CPR.",
+    options: ["True","False"],
+    answer: 0
+  },
+  {
+    q: "74) How long should you check for breathing with unconscious victim",
+    options: ["Do not check for breathing, continue chest compressions.","Not more than 2 seconds.","Not more than 5 seconds.","Not more than 10 seconds."],
+    answer: 2
+  },
+  {
+    q: "75) When you try to give an unresponsive adult a rescue breath and the chest does not appear to rise, what would you do next?",
+    options: ["Perform abdominal thrusts.","Begin CPR.","Go call 123.","Repeat the head tilt/chin lift maneuver and attempt the breath again."],
+    answer: 3
+  },
+  {
+    q: "76) While dining out in a restaurant you hear a mother cry out that her six-month-old child, who was given some toys by an older child, is gagging. His mouth area is turning blue and he's unable to take a breath or cry out. What would you do first in this scenario?",
+    options: ["Begin CPR","Attempt rescue breaths then compressions","Deliver back blows and chest thrusts","Blind finger Sweep."],
+    answer: 2
+  },
+  {
+    q: "77) What would your next step be after you are performing single-person CPR and the AED (Automatic External Defibrillator) advises a shock?",
+    options: ["call help","resume CPR","check for pulse","resume ventilation"],
+    answer: 1
+  },
+  {
+    q: "78) Placing an unconscious, breathing victim in the recovery position is important to maintain an open airway and to minimize the potential of blood and vomit to cause obstruction.",
+    options: ["True","False"],
+    answer: 0
+  },
+  {
+    q: "79) What is a faint?",
+    options: ["A response to fear.","A cardiac arrest patient.","A brief loss of consciousness.","A sign of flu."],
+    answer: 2
+  },
+  {
+    q: "80) The complete medical terminology for CPR is ...",
+    options: ["cardiac pulse restart","cardiopulmonary resuscitation","complex pulmonary radiation","cardiac pulmonary rebound"],
+    answer: 1
+  },
+  {
+    q: "81) what is the medical term for a short-lived loss brain function after head trauma?",
+    options: ["amnesia","concussion","atrophy","vertigo"],
+    answer: 1
+  },
+  {
+    q: "82) While performing CPR on an infant, another rescuer appears on the scene, what do you do next?",
+    options: ["Immediately transport the patient","Wait until exhausted then switch","Second rescuer help with CPR","Have second rescuer begin ventilation ratio 30:2"],
+    answer: 2
+  },
+  {
+    q: "83) You're having lunch with a friend and he begins to choke on some food. He can't speak, breathe or cough it up. How can you help?",
+    options: ["Put your fingers down his throat to dislodge the obstruction","Do abdominal thrust","Start CPR","Continuous back slaps"],
+    answer: 1
+  },
+  {
+    q: "84) You're having lunch with a friend and he begins to choke on some food. He can speak, breathe and cough. How can you help?",
+    options: ["Put your fingers down his throat to dislodge the obstruction","Do abdominal thrust","Encourage him to cough and stay with him","Continuous back slaps"],
+    answer: 2
+  },
+  {
+    q: "85) Which has the patient priorities in the right order",
+    options: ["Bone trauma, Burn, Breathing","Breathing, Bleeding, Burn, Bone trauma","Bleeding, Breathing, Bone, Burn","Burn, Breathing, Bone, Bleeding"],
+    answer: 1
+  },
+  {
+    q: "86) What is the first action when examining patient",
+    options: ["Breathing","Pulse","Speak to the victim and shake shoulder","External bleeding"],
+    answer: 2
+  },
+  {
+    q: "87) How to recognize a patient with a fractured skull?",
+    options: ["He or she has a blurred vision","He or she has headache","Watery blood or clear fluid coming out of the ear or nose","He is coughing"],
+    answer: 2
+  },
+  {
+    q: "88) When you start CPR and you will check pulse",
+    options: ["Not more than 5 seconds","Not more than 3 seconds","Not more than 10 seconds","Not more than 15 seconds"],
+    answer: 2
+  },
+  {
+    q: "89) The Egyptian ambulance service telephone number is",
+    options: ["112","123","111","122"],
+    answer: 1
+  },
+  {
+    q: "90) What would you give to someone who seems to have a heart attack?",
+    options: ["Massage","Aspirin","Water","CPR"],
+    answer: 1
+  },
+  {
+    q: "91) Which of the following is not type of head injuries",
+    options: ["Concussion","Brain contusion","Skull fracture","Vomiting blood"],
+    answer: 3
+  },
+  {
+    q: "92) Brief or partial loss of conscious level and loss of memory of events at the time of, or immediately preceding the injury is symptoms of",
+    options: ["Concussion","Skull fracture","Brain contusion","Brain tumor"],
+    answer: 0
+  },
+  {
+    q: "93) Why should you cover burns with a clean or sterile dressing?",
+    options: ["To prevent infection.","To cool burned area.","To keep the burned area warm.","Both a and c"],
+    answer: 3
+  },
+  {
+    {
+    q: "94) Second-degree burn ....",
+    options: [
+      "Involves only the top layer of skin.",
+      "Is red and blistered.",
+      "Destroys all layers of skin.",
+      "Is the most serious of burns."
+    ],
+    answer: 1
+  }
+];
